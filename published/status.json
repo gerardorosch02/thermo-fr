@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-01T03:51:16Z",
+  "written_at_utc": "2026-12-01T09:07:36Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -11,7 +11,7 @@
   "window_days": 90,
   "from_day": "2026-09-02",
   "tomorrow": "2026-12-02",
-  "forecast_versions": 80,
+  "forecast_versions": 81,
   "actual_days": 55,
   "scored_versions": 78,
   "live_record": {
@@ -63,18 +63,18 @@
   "model": {
     "feature_set": "honest_v2",
     "model_file": "honest_v2.txt",
-    "fitted_at_utc": "2026-11-02T07:16:49Z",
+    "fitted_at_utc": "2026-12-01T07:29:20Z",
     "train_from": "2021-01-01",
-    "train_to": "2026-11-01",
-    "train_hours": 51120,
+    "train_to": "2026-12-01",
+    "train_hours": 51816,
     "recent_check": {
-      "from": "2026-10-03",
-      "to": "2026-11-01",
-      "hours": 698,
+      "from": "2026-11-02",
+      "to": "2026-12-01",
+      "hours": 673,
       "excluded_from_stored_fit": false,
       "note": "a check on the last days before the fit, scored by a model fitted without them; the stored file was then fitted on all rows including these days, so this is not an out-of-sample result for the stored file and not the frozen holdout of docs/experiments.md",
-      "mae": 33.02,
-      "rmse": 43.0
+      "mae": 31.47,
+      "rmse": 43.75
     },
     "frozen_holdout": {
       "window": "2026-07-01 to 2026-10-10",
@@ -82,7 +82,8 @@
       "mae": 25.81,
       "crash_2026_10_01_to_10_10_mae": 36.0,
       "source": "docs/experiments.md, holdout row of 2026-10-10",
-      "method": "monthly walk-forward, backtest settings, not this file"
+      "method": "monthly walk-forward, backtest settings, not this file",
+      "note": "measured with the wind and solar proxy inputs missing on 52 of the 102 days; a development replay of 2026-11-19 with the proxies reconstructed for the 10:05 Paris cutoff gave 23.56 for honest_v2 at 800 trees of 63 leaves and 24.14 at the 300 trees of 31 leaves of the published file"
     },
     "features": [
       "hour",
@@ -132,18 +133,18 @@
   "fallback_model": {
     "feature_set": "honest",
     "model_file": "honest.txt",
-    "fitted_at_utc": "2026-11-02T07:17:02Z",
+    "fitted_at_utc": "2026-12-01T07:29:40Z",
     "train_from": "2021-01-01",
-    "train_to": "2026-11-01",
-    "train_hours": 51120,
+    "train_to": "2026-12-01",
+    "train_hours": 51816,
     "recent_check": {
-      "from": "2026-10-03",
-      "to": "2026-11-01",
-      "hours": 698,
+      "from": "2026-11-02",
+      "to": "2026-12-01",
+      "hours": 673,
       "excluded_from_stored_fit": false,
       "note": "a check on the last days before the fit, scored by a model fitted without them; the stored file was then fitted on all rows including these days, so this is not an out-of-sample result for the stored file and not the frozen holdout of docs/experiments.md",
-      "mae": 34.93,
-      "rmse": 45.62
+      "mae": 32.05,
+      "rmse": 44.27
     },
     "frozen_holdout": {
       "window": "2026-07-01 to 2026-10-10",
@@ -151,16 +152,17 @@
       "mae": 26.23,
       "crash_2026_10_01_to_10_10_mae": 33.76,
       "source": "docs/experiments.md, holdout row of 2026-10-10",
-      "method": "monthly walk-forward, backtest settings, not this file"
+      "method": "monthly walk-forward, backtest settings, not this file",
+      "note": "measured with the wind and solar proxy inputs missing on 52 of the 102 days; a development replay of 2026-11-19 with the proxies reconstructed for the 10:05 Paris cutoff gave 23.56 for honest_v2 at 800 trees of 63 leaves and 24.14 at the 300 trees of 31 leaves of the published file"
     }
   },
   "last_run": {
     "run_id": 1,
-    "command": "settle",
+    "command": "morning-run",
     "kind": "scheduled",
-    "delivery_day": null,
-    "started_at_utc": "2026-12-01T03:51:02Z",
-    "finished_at_utc": "2026-12-01T03:51:14Z",
+    "delivery_day": "2026-12-02",
+    "started_at_utc": "2026-12-01T09:05:44Z",
+    "finished_at_utc": "2026-12-01T09:07:35Z",
     "status": "ok",
     "message": ""
   },
@@ -297,17 +299,17 @@
     "backtest_file": "probabilistic_backtest.json",
     "calibration": {
       "applied": true,
-      "fitted_at_utc": "2026-11-02T07:17:00Z",
-      "pairs_hours": 32687,
-      "pairs_events": 1569,
-      "last_day": "2026-10-31",
+      "fitted_at_utc": "2026-12-01T07:29:37Z",
+      "pairs_hours": 33047,
+      "pairs_events": 1572,
+      "last_day": "2026-12-01",
       "method": "isotonic regression (increasing, clipped to [0, 1]) of the outcome on the raw probability, fitted on out-of-sample pairs only: walk-forward backtest predictions and settled live pre-market versions; refitted monthly with the models; applied to the raw probability at issue time",
       "pre_registration": "docs/experiments.md, 2026-10-12, branch prob-recalibration"
     },
     "model": {
-      "fitted_at_utc": "2026-11-02T07:17:00Z",
+      "fitted_at_utc": "2026-12-01T07:29:37Z",
       "train_from": "2021-01-01",
-      "train_to": "2026-11-01"
+      "train_to": "2026-12-01"
     },
     "public_components": [
       "negative"
