@@ -2,11 +2,11 @@
   "feature_set": "honest",
   "model": "lightgbm",
   "model_file": "honest.txt",
-  "fitted_at_utc": "2026-11-02T07:17:02Z",
+  "fitted_at_utc": "2026-12-01T07:29:40Z",
   "trigger": "dispatch",
   "train_from": "2021-01-01",
-  "train_to": "2026-11-01",
-  "train_hours": 51120,
+  "train_to": "2026-12-01",
+  "train_hours": 51816,
   "features": [
     "hour",
     "dow",
@@ -47,13 +47,13 @@
     "random_state": 7
   },
   "recent_check": {
-    "from": "2026-10-03",
-    "to": "2026-11-01",
-    "hours": 698,
+    "from": "2026-11-02",
+    "to": "2026-12-01",
+    "hours": 673,
     "excluded_from_stored_fit": false,
     "note": "a check on the last days before the fit, scored by a model fitted without them; the stored file was then fitted on all rows including these days, so this is not an out-of-sample result for the stored file and not the frozen holdout of docs/experiments.md",
-    "mae": 34.93,
-    "rmse": 45.62
+    "mae": 32.05,
+    "rmse": 44.27
   },
   "frozen_holdout": {
     "window": "2026-07-01 to 2026-10-10",
@@ -61,7 +61,8 @@
     "mae": 26.23,
     "crash_2026_10_01_to_10_10_mae": 33.76,
     "source": "docs/experiments.md, holdout row of 2026-10-10",
-    "method": "monthly walk-forward, backtest settings, not this file"
+    "method": "monthly walk-forward, backtest settings, not this file",
+    "note": "measured with the wind and solar proxy inputs missing on 52 of the 102 days; a development replay of 2026-11-19 with the proxies reconstructed for the 10:05 Paris cutoff gave 23.56 for honest_v2 at 800 trees of 63 leaves and 24.14 at the 300 trees of 31 leaves of the published file"
   },
   "note": "Feature set honest: every input is published before 12:00 Paris on the day before delivery."
 }

@@ -2,11 +2,11 @@
   "feature_set": "honest_v2",
   "model": "lightgbm",
   "model_file": "honest_v2.txt",
-  "fitted_at_utc": "2026-11-02T07:16:49Z",
+  "fitted_at_utc": "2026-12-01T07:29:20Z",
   "trigger": "dispatch",
   "train_from": "2021-01-01",
-  "train_to": "2026-11-01",
-  "train_hours": 51120,
+  "train_to": "2026-12-01",
+  "train_hours": 51816,
   "features": [
     "hour",
     "dow",
@@ -63,13 +63,13 @@
     "random_state": 7
   },
   "recent_check": {
-    "from": "2026-10-03",
-    "to": "2026-11-01",
-    "hours": 698,
+    "from": "2026-11-02",
+    "to": "2026-12-01",
+    "hours": 673,
     "excluded_from_stored_fit": false,
     "note": "a check on the last days before the fit, scored by a model fitted without them; the stored file was then fitted on all rows including these days, so this is not an out-of-sample result for the stored file and not the frozen holdout of docs/experiments.md",
-    "mae": 33.02,
-    "rmse": 43.0
+    "mae": 31.47,
+    "rmse": 43.75
   },
   "frozen_holdout": {
     "window": "2026-07-01 to 2026-10-10",
@@ -77,29 +77,30 @@
     "mae": 25.81,
     "crash_2026_10_01_to_10_10_mae": 36.0,
     "source": "docs/experiments.md, holdout row of 2026-10-10",
-    "method": "monthly walk-forward, backtest settings, not this file"
+    "method": "monthly walk-forward, backtest settings, not this file",
+    "note": "measured with the wind and solar proxy inputs missing on 52 of the 102 days; a development replay of 2026-11-19 with the proxies reconstructed for the 10:05 Paris cutoff gave 23.56 for honest_v2 at 800 trees of 63 leaves and 24.14 at the 300 trees of 31 leaves of the published file"
   },
   "note": "Feature set honest_v2: every input is published before 12:00 Paris on the day before delivery and before the pre-market issue time, 10:05 Paris on D-1.",
   "wind_proxy": {
     "file": "wind_proxy.json",
-    "from": "2025-11-01 00:00:00+00:00",
-    "to": "2026-10-31 23:00:00+00:00",
+    "from": "2025-12-01 00:00:00+00:00",
+    "to": "2026-11-30 23:00:00+00:00",
     "hours": 8732,
-    "capacity_mw": 21934.1,
-    "mae_mw": 1434.5,
-    "bias_mw": -647.2,
-    "r2": 0.7918,
+    "capacity_mw": 22201.5,
+    "mae_mw": 1437.5,
+    "bias_mw": -669.4,
+    "r2": 0.8058,
     "mean_actual_mw": 5767.6
   },
   "solar_proxy": {
     "file": "solar_proxy.json",
-    "from": "2025-11-01 00:00:00+00:00",
-    "to": "2026-10-31 23:00:00+00:00",
+    "from": "2025-12-01 00:00:00+00:00",
+    "to": "2026-11-30 23:00:00+00:00",
     "hours": 8732,
-    "capacity_mw": 22499.3,
-    "mae_mw": 1076.2,
-    "bias_mw": -231.1,
-    "r2": 0.8931,
-    "mean_actual_mw": 4060.9
+    "capacity_mw": 22543.8,
+    "mae_mw": 1110.0,
+    "bias_mw": -258.1,
+    "r2": 0.8872,
+    "mean_actual_mw": 4082.8
   }
 }
