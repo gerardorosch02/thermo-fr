@@ -235,37 +235,37 @@
     }
   },
   "live": {
-    "days": 36,
+    "days": 37,
     "shape": {
-      "hours": 864,
-      "days": 36,
+      "hours": 888,
+      "days": 37,
       "model": {
-        "shape_mae": 21.78,
-        "spread_error": 22.16,
-        "cheapest2_hit_rate": 0.653,
-        "dearest2_hit_rate": 0.583
+        "shape_mae": 21.63,
+        "spread_error": 21.95,
+        "cheapest2_hit_rate": 0.649,
+        "dearest2_hit_rate": 0.581
       },
       "d1": {
-        "shape_mae": 27.01,
-        "spread_error": 24.43,
+        "shape_mae": 28.37,
+        "spread_error": 27.19,
         "cheapest2_hit_rate": 0.514,
-        "dearest2_hit_rate": 0.583
+        "dearest2_hit_rate": 0.581
       }
     },
     "battery": {
-      "days": 36,
-      "perfect_eur_per_day": 253.1,
+      "days": 37,
+      "perfect_eur_per_day": 250.02,
       "model": {
-        "eur_per_day": 233.04,
-        "share_of_perfect": 0.921,
-        "days_traded": 36,
+        "eur_per_day": 230.49,
+        "share_of_perfect": 0.922,
+        "days_traded": 37,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 211.76,
-        "share_of_perfect": 0.837,
-        "days_traded": 36,
+        "eur_per_day": 206.74,
+        "share_of_perfect": 0.827,
+        "days_traded": 37,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -810,6 +810,21 @@
         "discharge_d1": 18,
         "shape_mae_model": 47.1441666666667,
         "shape_mae_d1": 52.25807291666666
+      },
+      {
+        "delivery_day": "2026-12-05",
+        "hours": 24,
+        "value_perfect": 138.82409999999987,
+        "value_model": 138.74909999999988,
+        "traded_model": true,
+        "charge_model": 3,
+        "discharge_model": 18,
+        "value_d1": 26.034299999999973,
+        "traded_d1": true,
+        "charge_d1": 3,
+        "discharge_d1": 8,
+        "shape_mae_model": 16.346302083333327,
+        "shape_mae_d1": 77.05694444444445
       }
     ]
   },
