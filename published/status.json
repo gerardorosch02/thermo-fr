@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-08T09:34:38Z",
+  "written_at_utc": "2026-12-08T13:21:39Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -12,12 +12,12 @@
   "from_day": "2026-09-09",
   "tomorrow": "2026-12-09",
   "forecast_versions": 90,
-  "actual_days": 62,
-  "scored_versions": 86,
+  "actual_days": 63,
+  "scored_versions": 88,
   "live_record": {
     "default": {
       "feature_set": "honest_v2",
-      "days": 35,
+      "days": 36,
       "late_only_days": [
         {
           "delivery_day": "2026-10-13",
@@ -32,10 +32,10 @@
       ],
       "window_days": 30,
       "first_premarket_day": "2026-10-14",
-      "last_premarket_day": "2026-12-05",
+      "last_premarket_day": "2026-12-09",
       "days_in_window": 30,
-      "model_mae": 32.14,
-      "model_rmse": 39.66,
+      "model_mae": 32.48,
+      "model_rmse": 39.33,
       "scored_against": "the auction result; the EEX traded price is the only benchmark (Versus the market)",
       "status": "ok"
     },
@@ -158,11 +158,11 @@
   },
   "last_run": {
     "run_id": 1,
-    "command": "morning-run",
+    "command": "settle",
     "kind": "scheduled",
-    "delivery_day": "2026-12-09",
-    "started_at_utc": "2026-12-08T09:30:47Z",
-    "finished_at_utc": "2026-12-08T09:34:36Z",
+    "delivery_day": null,
+    "started_at_utc": "2026-12-08T13:20:46Z",
+    "finished_at_utc": "2026-12-08T13:21:37Z",
     "status": "ok",
     "message": ""
   },
@@ -185,37 +185,37 @@
     "carried_note": "this machine holds no traded prices; the aggregates are the last ones computed on the laptop"
   },
   "shape_battery": {
-    "days": 37,
+    "days": 38,
     "shape": {
-      "hours": 888,
-      "days": 37,
+      "hours": 912,
+      "days": 38,
       "model": {
-        "shape_mae": 21.63,
-        "spread_error": 21.95,
-        "cheapest2_hit_rate": 0.649,
-        "dearest2_hit_rate": 0.581
+        "shape_mae": 21.39,
+        "spread_error": 21.82,
+        "cheapest2_hit_rate": 0.645,
+        "dearest2_hit_rate": 0.566
       },
       "d1": {
-        "shape_mae": 28.37,
-        "spread_error": 27.19,
-        "cheapest2_hit_rate": 0.514,
-        "dearest2_hit_rate": 0.581
+        "shape_mae": 28.3,
+        "spread_error": 27.74,
+        "cheapest2_hit_rate": 0.526,
+        "dearest2_hit_rate": 0.566
       }
     },
     "battery": {
-      "days": 37,
-      "perfect_eur_per_day": 250.02,
+      "days": 38,
+      "perfect_eur_per_day": 245.79,
       "model": {
-        "eur_per_day": 230.49,
-        "share_of_perfect": 0.922,
-        "days_traded": 37,
+        "eur_per_day": 226.24,
+        "share_of_perfect": 0.92,
+        "days_traded": 38,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 206.74,
+        "eur_per_day": 203.37,
         "share_of_perfect": 0.827,
-        "days_traded": 37,
+        "days_traded": 38,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -223,19 +223,19 @@
   },
   "probabilistic": {
     "live": {
-      "days": 35,
-      "hours": 840,
+      "days": 36,
+      "hours": 864,
       "negative": {
         "events": 3,
-        "hours": 840,
-        "brier": 0.00353,
-        "brier_base_rate": 0.00356,
-        "log_loss": 0.0173,
+        "hours": 864,
+        "brier": 0.00343,
+        "brier_base_rate": 0.00346,
+        "log_loss": 0.0168,
         "reliability": [
           {
             "bin": "0.0-0.1",
-            "n": 824,
-            "mean_forecast": 0.0056,
+            "n": 848,
+            "mean_forecast": 0.0055,
             "observed_frequency": 0.0024
           },
           {
@@ -294,7 +294,7 @@
           }
         ]
       },
-      "negative_calibrated_hours": 840
+      "negative_calibrated_hours": 864
     },
     "backtest_file": "probabilistic_backtest.json",
     "calibration": {

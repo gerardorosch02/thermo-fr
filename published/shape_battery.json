@@ -235,37 +235,37 @@
     }
   },
   "live": {
-    "days": 37,
+    "days": 38,
     "shape": {
-      "hours": 888,
-      "days": 37,
+      "hours": 912,
+      "days": 38,
       "model": {
-        "shape_mae": 21.63,
-        "spread_error": 21.95,
-        "cheapest2_hit_rate": 0.649,
-        "dearest2_hit_rate": 0.581
+        "shape_mae": 21.39,
+        "spread_error": 21.82,
+        "cheapest2_hit_rate": 0.645,
+        "dearest2_hit_rate": 0.566
       },
       "d1": {
-        "shape_mae": 28.37,
-        "spread_error": 27.19,
-        "cheapest2_hit_rate": 0.514,
-        "dearest2_hit_rate": 0.581
+        "shape_mae": 28.3,
+        "spread_error": 27.74,
+        "cheapest2_hit_rate": 0.526,
+        "dearest2_hit_rate": 0.566
       }
     },
     "battery": {
-      "days": 37,
-      "perfect_eur_per_day": 250.02,
+      "days": 38,
+      "perfect_eur_per_day": 245.79,
       "model": {
-        "eur_per_day": 230.49,
-        "share_of_perfect": 0.922,
-        "days_traded": 37,
+        "eur_per_day": 226.24,
+        "share_of_perfect": 0.92,
+        "days_traded": 38,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 206.74,
+        "eur_per_day": 203.37,
         "share_of_perfect": 0.827,
-        "days_traded": 37,
+        "days_traded": 38,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -825,6 +825,21 @@
         "discharge_d1": 8,
         "shape_mae_model": 16.346302083333327,
         "shape_mae_d1": 77.05694444444445
+      },
+      {
+        "delivery_day": "2026-12-09",
+        "hours": 24,
+        "value_perfect": 89.41600000000005,
+        "value_model": 69.17660000000006,
+        "traded_model": true,
+        "charge_model": 4,
+        "discharge_model": 18,
+        "value_d1": 78.69319999999999,
+        "traded_d1": true,
+        "charge_d1": 3,
+        "discharge_d1": 17,
+        "shape_mae_model": 12.634687500000013,
+        "shape_mae_d1": 25.842421874999996
       }
     ]
   },
