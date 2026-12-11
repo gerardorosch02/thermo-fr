@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-11T12:14:56Z",
+  "written_at_utc": "2026-12-11T13:21:51Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -12,8 +12,8 @@
   "from_day": "2026-09-12",
   "tomorrow": "2026-12-12",
   "forecast_versions": 94,
-  "actual_days": 65,
-  "scored_versions": 91,
+  "actual_days": 66,
+  "scored_versions": 92,
   "live_record": {
     "default": {
       "feature_set": "honest_v2",
@@ -33,6 +33,11 @@
           "delivery_day": "2026-12-11",
           "versions": 1,
           "first_issued_utc": "2026-12-10T12:55:38Z"
+        },
+        {
+          "delivery_day": "2026-12-12",
+          "versions": 1,
+          "first_issued_utc": "2026-12-11T12:14:54Z"
         }
       ],
       "window_days": 30,
@@ -163,11 +168,11 @@
   },
   "last_run": {
     "run_id": 1,
-    "command": "morning-run",
+    "command": "settle",
     "kind": "scheduled",
-    "delivery_day": "2026-12-12",
-    "started_at_utc": "2026-12-11T12:11:13Z",
-    "finished_at_utc": "2026-12-11T12:14:54Z",
+    "delivery_day": null,
+    "started_at_utc": "2026-12-11T13:20:46Z",
+    "finished_at_utc": "2026-12-11T13:21:49Z",
     "status": "ok",
     "message": ""
   },
@@ -190,37 +195,37 @@
     "carried_note": "this machine holds no traded prices; the aggregates are the last ones computed on the laptop"
   },
   "shape_battery": {
-    "days": 40,
+    "days": 41,
     "shape": {
-      "hours": 960,
-      "days": 40,
+      "hours": 984,
+      "days": 41,
       "model": {
-        "shape_mae": 21.05,
-        "spread_error": 21.9,
-        "cheapest2_hit_rate": 0.625,
-        "dearest2_hit_rate": 0.575
+        "shape_mae": 20.83,
+        "spread_error": 21.52,
+        "cheapest2_hit_rate": 0.622,
+        "dearest2_hit_rate": 0.573
       },
       "d1": {
-        "shape_mae": 27.6,
-        "spread_error": 26.79,
-        "cheapest2_hit_rate": 0.55,
-        "dearest2_hit_rate": 0.562
+        "shape_mae": 27.42,
+        "spread_error": 26.28,
+        "cheapest2_hit_rate": 0.549,
+        "dearest2_hit_rate": 0.561
       }
     },
     "battery": {
-      "days": 40,
-      "perfect_eur_per_day": 238.3,
+      "days": 41,
+      "perfect_eur_per_day": 233.55,
       "model": {
-        "eur_per_day": 219.39,
-        "share_of_perfect": 0.921,
-        "days_traded": 40,
+        "eur_per_day": 214.78,
+        "share_of_perfect": 0.92,
+        "days_traded": 41,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 197.61,
+        "eur_per_day": 193.55,
         "share_of_perfect": 0.829,
-        "days_traded": 40,
+        "days_traded": 41,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -228,19 +233,19 @@
   },
   "probabilistic": {
     "live": {
-      "days": 38,
-      "hours": 912,
+      "days": 39,
+      "hours": 936,
       "negative": {
         "events": 3,
-        "hours": 912,
-        "brier": 0.00325,
-        "brier_base_rate": 0.00328,
-        "log_loss": 0.0159,
+        "hours": 936,
+        "brier": 0.00317,
+        "brier_base_rate": 0.00319,
+        "log_loss": 0.0155,
         "reliability": [
           {
             "bin": "0.0-0.1",
-            "n": 896,
-            "mean_forecast": 0.0052,
+            "n": 920,
+            "mean_forecast": 0.0051,
             "observed_frequency": 0.0022
           },
           {
@@ -299,7 +304,7 @@
           }
         ]
       },
-      "negative_calibrated_hours": 912
+      "negative_calibrated_hours": 936
     },
     "backtest_file": "probabilistic_backtest.json",
     "calibration": {
