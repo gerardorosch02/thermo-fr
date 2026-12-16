@@ -235,37 +235,37 @@
     }
   },
   "live": {
-    "days": 41,
+    "days": 42,
     "shape": {
-      "hours": 984,
-      "days": 41,
+      "hours": 1008,
+      "days": 42,
       "model": {
-        "shape_mae": 20.83,
-        "spread_error": 21.52,
-        "cheapest2_hit_rate": 0.622,
-        "dearest2_hit_rate": 0.573
+        "shape_mae": 20.71,
+        "spread_error": 21.39,
+        "cheapest2_hit_rate": 0.631,
+        "dearest2_hit_rate": 0.56
       },
       "d1": {
-        "shape_mae": 27.42,
-        "spread_error": 26.28,
-        "cheapest2_hit_rate": 0.549,
-        "dearest2_hit_rate": 0.561
+        "shape_mae": 27.14,
+        "spread_error": 26.22,
+        "cheapest2_hit_rate": 0.536,
+        "dearest2_hit_rate": 0.548
       }
     },
     "battery": {
-      "days": 41,
-      "perfect_eur_per_day": 233.55,
+      "days": 42,
+      "perfect_eur_per_day": 231.4,
       "model": {
-        "eur_per_day": 214.78,
-        "share_of_perfect": 0.92,
-        "days_traded": 41,
+        "eur_per_day": 212.0,
+        "share_of_perfect": 0.916,
+        "days_traded": 42,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 193.55,
-        "share_of_perfect": 0.829,
-        "days_traded": 41,
+        "eur_per_day": 192.1,
+        "share_of_perfect": 0.83,
+        "days_traded": 42,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -885,6 +885,21 @@
         "discharge_d1": 17,
         "shape_mae_model": 12.309791666666667,
         "shape_mae_d1": 20.095182291666664
+      },
+      {
+        "delivery_day": "2026-12-17",
+        "hours": 24,
+        "value_perfect": 143.16830000000004,
+        "value_model": 97.98030000000006,
+        "traded_model": true,
+        "charge_model": 1,
+        "discharge_model": 7,
+        "value_d1": 132.48420000000004,
+        "traded_d1": true,
+        "charge_d1": 3,
+        "discharge_d1": 17,
+        "shape_mae_model": 15.608958333333335,
+        "shape_mae_d1": 15.950789930555553
       }
     ]
   },
