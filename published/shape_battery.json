@@ -235,37 +235,37 @@
     }
   },
   "live": {
-    "days": 42,
+    "days": 43,
     "shape": {
-      "hours": 1008,
-      "days": 42,
+      "hours": 1032,
+      "days": 43,
       "model": {
-        "shape_mae": 20.71,
-        "spread_error": 21.39,
-        "cheapest2_hit_rate": 0.631,
-        "dearest2_hit_rate": 0.56
+        "shape_mae": 20.47,
+        "spread_error": 21.08,
+        "cheapest2_hit_rate": 0.628,
+        "dearest2_hit_rate": 0.558
       },
       "d1": {
-        "shape_mae": 27.14,
-        "spread_error": 26.22,
-        "cheapest2_hit_rate": 0.536,
-        "dearest2_hit_rate": 0.548
+        "shape_mae": 27.87,
+        "spread_error": 26.71,
+        "cheapest2_hit_rate": 0.523,
+        "dearest2_hit_rate": 0.547
       }
     },
     "battery": {
-      "days": 42,
-      "perfect_eur_per_day": 231.4,
+      "days": 43,
+      "perfect_eur_per_day": 228.42,
       "model": {
-        "eur_per_day": 212.0,
-        "share_of_perfect": 0.916,
-        "days_traded": 42,
+        "eur_per_day": 208.51,
+        "share_of_perfect": 0.913,
+        "days_traded": 43,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 192.1,
-        "share_of_perfect": 0.83,
-        "days_traded": 42,
+        "eur_per_day": 189.09,
+        "share_of_perfect": 0.828,
+        "days_traded": 43,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -690,6 +690,21 @@
         "discharge_d1": 18,
         "shape_mae_model": 28.98505208333333,
         "shape_mae_d1": 41.127552083333335
+      },
+      {
+        "delivery_day": "2026-11-21",
+        "hours": 24,
+        "value_perfect": 103.26759999999996,
+        "value_model": 62.12060000000008,
+        "traded_model": true,
+        "charge_model": 4,
+        "discharge_model": 17,
+        "value_d1": 62.75560000000007,
+        "traded_d1": true,
+        "charge_d1": 3,
+        "discharge_d1": 17,
+        "shape_mae_model": 10.31559895833333,
+        "shape_mae_d1": 58.341145833333336
       },
       {
         "delivery_day": "2026-11-24",
