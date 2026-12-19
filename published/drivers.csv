@@ -3214,3 +3214,30 @@ delivery_day,issued_at_utc,feature_set,feature,group,value,contribution
 2026-12-17,2026-12-16T11:15:54Z,honest_v2,spread_ch_lag1,neighbour prices,-72.62333333333333,3.4580554415729794
 2026-12-17,2026-12-16T11:15:54Z,honest_v2,residual_v2_mw,load and temperature,6853.488279500925,4.727501657729606
 2026-12-17,2026-12-16T11:15:54Z,honest_v2,expected_value,model average,,117.21812220541261
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,hour,calendar,11.5,-0.04606958955367287
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,dow,calendar,6.0,-4.343110873684307
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,month,calendar,12.0,-0.4912506714436753
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,holiday,calendar,0.0,0.01337661514318525
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,day_of_year,calendar,354.0,-5.835174017394546
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,load_fc_mw,load and temperature,54653.125,3.109214359307851
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,temp_c,load and temperature,9.05025697503671,-0.3111972874830375
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,wind100_ms,wind,8.856047453703704,-14.252941549347144
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,radiation_wm2,solar,42.384375,1.0939652485738565
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag1,recent French prices (model following the market),58.32395833333334,-23.12134462316676
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag2,recent French prices (model following the market),163.77072916666665,0.0551581825904369
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag7,recent French prices (model following the market),156.56822916666667,5.947174217286573
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag1_mean,recent French prices (model following the market),58.32395833333334,-5.695814683213192
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag1_min,recent French prices (model following the market),11.050000000000002,1.8208634843314464
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag1_max,recent French prices (model following the market),110.32749999999999,-7.059996251170914
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag7_mean,recent French prices (model following the market),156.56822916666667,-0.36638614677272446
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,wind_proxy_mw,wind,12575.542718618977,-18.99008938978825
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,solar_proxy_mw,solar,1045.7747687499998,0.6935454575959993
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,day_type,calendar,2.0,-7.402881244699238
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,bridge_day,calendar,0.0,0.0007881260695919856
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,pre_holiday,calendar,0.0,0.0
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,post_holiday,calendar,0.0,-0.005790390043719295
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,year_end_break,calendar,0.0,0.15047115089862254
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,same_type_lag_days,calendar,7.0,-1.0667455203623877
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag_same_type,recent French prices (model following the market),156.56822916666667,9.333152711034982
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,price_lag_same_type_mean,recent French prices (model following the market),156.56822916666667,-3.6807495514359005
+2026-12-20,2026-12-19T17:37:35Z,honest_v2,expected_value,model average,,117.2035356580423
