@@ -235,37 +235,37 @@
     }
   },
   "live": {
-    "days": 43,
+    "days": 44,
     "shape": {
-      "hours": 1032,
-      "days": 43,
+      "hours": 1056,
+      "days": 44,
       "model": {
-        "shape_mae": 20.47,
-        "spread_error": 21.08,
-        "cheapest2_hit_rate": 0.628,
-        "dearest2_hit_rate": 0.558
+        "shape_mae": 20.88,
+        "spread_error": 20.81,
+        "cheapest2_hit_rate": 0.636,
+        "dearest2_hit_rate": 0.557
       },
       "d1": {
-        "shape_mae": 27.87,
-        "spread_error": 26.71,
-        "cheapest2_hit_rate": 0.523,
-        "dearest2_hit_rate": 0.547
+        "shape_mae": 28.21,
+        "spread_error": 26.74,
+        "cheapest2_hit_rate": 0.511,
+        "dearest2_hit_rate": 0.534
       }
     },
     "battery": {
-      "days": 43,
-      "perfect_eur_per_day": 228.42,
+      "days": 44,
+      "perfect_eur_per_day": 230.36,
       "model": {
-        "eur_per_day": 208.51,
+        "eur_per_day": 210.32,
         "share_of_perfect": 0.913,
-        "days_traded": 43,
+        "days_traded": 44,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 189.09,
-        "share_of_perfect": 0.828,
-        "days_traded": 43,
+        "eur_per_day": 191.15,
+        "share_of_perfect": 0.83,
+        "days_traded": 44,
         "days_skipped": 0,
         "losing_days": 0
       }
@@ -915,6 +915,21 @@
         "discharge_d1": 17,
         "shape_mae_model": 15.608958333333335,
         "shape_mae_d1": 15.950789930555553
+      },
+      {
+        "delivery_day": "2026-12-20",
+        "hours": 24,
+        "value_perfect": 313.6008,
+        "value_model": 288.1336,
+        "traded_model": true,
+        "charge_model": 3,
+        "discharge_model": 17,
+        "value_d1": 279.6715,
+        "traded_d1": true,
+        "charge_d1": 5,
+        "discharge_d1": 19,
+        "shape_mae_model": 38.56072916666667,
+        "shape_mae_d1": 42.96312499999999
       }
     ]
   },

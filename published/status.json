@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-19T17:37:37Z",
+  "written_at_utc": "2026-12-20T17:45:52Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -9,11 +9,11 @@
   "fallback_model_file": "model/honest.txt",
   "model_note": "Every forecast version in forecasts.csv and scores.csv carries the model that produced it in the model column: gbm:<file> for a stored model, with the suffix :fallback when the default model's inputs were missing and the fallback model was used, and gbm for a model fitted live.",
   "window_days": 90,
-  "from_day": "2026-09-20",
-  "tomorrow": "2026-12-20",
+  "from_day": "2026-09-21",
+  "tomorrow": "2026-12-21",
   "forecast_versions": 96,
-  "actual_days": 74,
-  "scored_versions": 95,
+  "actual_days": 76,
+  "scored_versions": 96,
   "live_record": {
     "default": {
       "feature_set": "honest_v2",
@@ -43,6 +43,11 @@
           "delivery_day": "2026-12-17",
           "versions": 1,
           "first_issued_utc": "2026-12-16T11:15:54Z"
+        },
+        {
+          "delivery_day": "2026-12-20",
+          "versions": 1,
+          "first_issued_utc": "2026-12-19T17:37:35Z"
         }
       ],
       "window_days": 30,
@@ -173,13 +178,13 @@
   },
   "last_run": {
     "run_id": 1,
-    "command": "morning-run",
+    "command": "settle",
     "kind": "scheduled",
-    "delivery_day": "2026-12-20",
-    "started_at_utc": "2026-12-19T17:35:20Z",
-    "finished_at_utc": "2026-12-19T17:37:36Z",
-    "status": "partial",
-    "message": "model: honest_v2.txt needs price_nl_lag1, spread_nl_lag1, missing for 2026-12-20; predi"
+    "delivery_day": null,
+    "started_at_utc": "2026-12-20T17:44:59Z",
+    "finished_at_utc": "2026-12-20T17:45:50Z",
+    "status": "ok",
+    "message": ""
   },
   "market": {
     "source": "EEX French Day-Ahead Base and Peak futures traded before the auction, collected locally; traded prices are not republished.",
@@ -200,37 +205,37 @@
     "carried_note": "this machine holds no traded prices; the aggregates are the last ones computed on the laptop"
   },
   "shape_battery": {
-    "days": 43,
+    "days": 44,
     "shape": {
-      "hours": 1032,
-      "days": 43,
+      "hours": 1056,
+      "days": 44,
       "model": {
-        "shape_mae": 20.47,
-        "spread_error": 21.08,
-        "cheapest2_hit_rate": 0.628,
-        "dearest2_hit_rate": 0.558
+        "shape_mae": 20.88,
+        "spread_error": 20.81,
+        "cheapest2_hit_rate": 0.636,
+        "dearest2_hit_rate": 0.557
       },
       "d1": {
-        "shape_mae": 27.87,
-        "spread_error": 26.71,
-        "cheapest2_hit_rate": 0.523,
-        "dearest2_hit_rate": 0.547
+        "shape_mae": 28.21,
+        "spread_error": 26.74,
+        "cheapest2_hit_rate": 0.511,
+        "dearest2_hit_rate": 0.534
       }
     },
     "battery": {
-      "days": 43,
-      "perfect_eur_per_day": 228.42,
+      "days": 44,
+      "perfect_eur_per_day": 230.36,
       "model": {
-        "eur_per_day": 208.51,
+        "eur_per_day": 210.32,
         "share_of_perfect": 0.913,
-        "days_traded": 43,
+        "days_traded": 44,
         "days_skipped": 0,
         "losing_days": 0
       },
       "d1": {
-        "eur_per_day": 189.09,
-        "share_of_perfect": 0.828,
-        "days_traded": 43,
+        "eur_per_day": 191.15,
+        "share_of_perfect": 0.83,
+        "days_traded": 44,
         "days_skipped": 0,
         "losing_days": 0
       }
