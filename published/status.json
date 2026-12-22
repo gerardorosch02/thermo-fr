@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-22T13:21:46Z",
+  "written_at_utc": "2026-12-22T13:26:58Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -11,7 +11,7 @@
   "window_days": 90,
   "from_day": "2026-09-23",
   "tomorrow": "2026-12-23",
-  "forecast_versions": 97,
+  "forecast_versions": 98,
   "actual_days": 78,
   "scored_versions": 97,
   "live_record": {
@@ -183,11 +183,11 @@
   },
   "last_run": {
     "run_id": 1,
-    "command": "settle",
+    "command": "morning-run",
     "kind": "scheduled",
-    "delivery_day": null,
-    "started_at_utc": "2026-12-22T13:21:06Z",
-    "finished_at_utc": "2026-12-22T13:21:45Z",
+    "delivery_day": "2026-12-23",
+    "started_at_utc": "2026-12-22T13:23:15Z",
+    "finished_at_utc": "2026-12-22T13:26:56Z",
     "status": "ok",
     "message": ""
   },
