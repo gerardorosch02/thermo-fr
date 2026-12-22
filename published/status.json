@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-22T13:26:58Z",
+  "written_at_utc": "2026-12-22T19:55:49Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -13,7 +13,7 @@
   "tomorrow": "2026-12-23",
   "forecast_versions": 98,
   "actual_days": 78,
-  "scored_versions": 97,
+  "scored_versions": 98,
   "live_record": {
     "default": {
       "feature_set": "honest_v2",
@@ -53,6 +53,11 @@
           "delivery_day": "2026-12-22",
           "versions": 1,
           "first_issued_utc": "2026-12-21T12:35:12Z"
+        },
+        {
+          "delivery_day": "2026-12-23",
+          "versions": 1,
+          "first_issued_utc": "2026-12-22T13:26:56Z"
         }
       ],
       "window_days": 30,
@@ -183,11 +188,11 @@
   },
   "last_run": {
     "run_id": 1,
-    "command": "morning-run",
+    "command": "settle",
     "kind": "scheduled",
-    "delivery_day": "2026-12-23",
-    "started_at_utc": "2026-12-22T13:23:15Z",
-    "finished_at_utc": "2026-12-22T13:26:56Z",
+    "delivery_day": null,
+    "started_at_utc": "2026-12-22T19:54:53Z",
+    "finished_at_utc": "2026-12-22T19:55:47Z",
     "status": "ok",
     "message": ""
   },
@@ -199,7 +204,7 @@
     "benchmark": "the only benchmark of the level forecast: the window VWAP of the traded future, scored at the auction result",
     "counts": "windows (one per delivery day and product, base or peak) of settled delivery days whose published pre-market version of the default set (the version shown on the public site, read from published/forecasts.csv on main) was issued before the market window (11:15 Paris on the trade date), scored against the auction result; days whose published versions were all issued later, days with only a local version on the collecting machine, and days without a traded price are not counted; the backfilled walk-forward record in the README (42 windows) is a separate, out-of-sample reissue, not part of this count",
     "versions": "published pre-market versions (the public site's)",
-    "computed_at_utc": "2026-12-22T13:17:03Z",
+    "computed_at_utc": "2026-12-22T13:30:06Z",
     "hit_rate": 0.511,
     "mean_pnl_per_mwh": -0.08,
     "model_mae": 24.02,
@@ -210,58 +215,58 @@
     "carried_note": "this machine holds no traded prices; the aggregates are the last ones computed on the laptop"
   },
   "shape_battery": {
-    "days": 45,
+    "days": 46,
     "shape": {
-      "hours": 1080,
-      "days": 45,
+      "hours": 1104,
+      "days": 46,
       "model": {
-        "shape_mae": 20.73,
-        "spread_error": 20.88,
-        "cheapest2_hit_rate": 0.644,
-        "dearest2_hit_rate": 0.556
+        "shape_mae": 20.89,
+        "spread_error": 20.44,
+        "cheapest2_hit_rate": 0.63,
+        "dearest2_hit_rate": 0.543
       },
       "d1": {
-        "shape_mae": 28.06,
-        "spread_error": 26.77,
-        "cheapest2_hit_rate": 0.522,
-        "dearest2_hit_rate": 0.522
+        "shape_mae": 28.22,
+        "spread_error": 26.5,
+        "cheapest2_hit_rate": 0.511,
+        "dearest2_hit_rate": 0.511
       }
     },
     "battery": {
-      "days": 45,
-      "perfect_eur_per_day": 228.15,
+      "days": 46,
+      "perfect_eur_per_day": 223.72,
       "model": {
-        "eur_per_day": 208.55,
-        "share_of_perfect": 0.914,
-        "days_traded": 45,
+        "eur_per_day": 203.64,
+        "share_of_perfect": 0.91,
+        "days_traded": 46,
         "days_skipped": 0,
-        "losing_days": 0
+        "losing_days": 1
       },
       "d1": {
-        "eur_per_day": 188.66,
-        "share_of_perfect": 0.827,
-        "days_traded": 45,
+        "eur_per_day": 184.18,
+        "share_of_perfect": 0.823,
+        "days_traded": 46,
         "days_skipped": 0,
-        "losing_days": 0
+        "losing_days": 1
       }
     }
   },
   "probabilistic": {
     "live": {
-      "days": 41,
-      "hours": 984,
+      "days": 42,
+      "hours": 1008,
       "negative": {
         "events": 3,
-        "hours": 984,
-        "brier": 0.00301,
-        "brier_base_rate": 0.00304,
-        "log_loss": 0.0148,
+        "hours": 1008,
+        "brier": 0.00294,
+        "brier_base_rate": 0.00297,
+        "log_loss": 0.0145,
         "reliability": [
           {
             "bin": "0.0-0.1",
-            "n": 968,
-            "mean_forecast": 0.0049,
-            "observed_frequency": 0.0021
+            "n": 992,
+            "mean_forecast": 0.0048,
+            "observed_frequency": 0.002
           },
           {
             "bin": "0.1-0.2",
@@ -319,7 +324,7 @@
           }
         ]
       },
-      "negative_calibrated_hours": 984
+      "negative_calibrated_hours": 1008
     },
     "backtest_file": "probabilistic_backtest.json",
     "calibration": {

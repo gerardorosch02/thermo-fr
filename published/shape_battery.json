@@ -235,39 +235,39 @@
     }
   },
   "live": {
-    "days": 45,
+    "days": 46,
     "shape": {
-      "hours": 1080,
-      "days": 45,
+      "hours": 1104,
+      "days": 46,
       "model": {
-        "shape_mae": 20.73,
-        "spread_error": 20.88,
-        "cheapest2_hit_rate": 0.644,
-        "dearest2_hit_rate": 0.556
+        "shape_mae": 20.89,
+        "spread_error": 20.44,
+        "cheapest2_hit_rate": 0.63,
+        "dearest2_hit_rate": 0.543
       },
       "d1": {
-        "shape_mae": 28.06,
-        "spread_error": 26.77,
-        "cheapest2_hit_rate": 0.522,
-        "dearest2_hit_rate": 0.522
+        "shape_mae": 28.22,
+        "spread_error": 26.5,
+        "cheapest2_hit_rate": 0.511,
+        "dearest2_hit_rate": 0.511
       }
     },
     "battery": {
-      "days": 45,
-      "perfect_eur_per_day": 228.15,
+      "days": 46,
+      "perfect_eur_per_day": 223.72,
       "model": {
-        "eur_per_day": 208.55,
-        "share_of_perfect": 0.914,
-        "days_traded": 45,
+        "eur_per_day": 203.64,
+        "share_of_perfect": 0.91,
+        "days_traded": 46,
         "days_skipped": 0,
-        "losing_days": 0
+        "losing_days": 1
       },
       "d1": {
-        "eur_per_day": 188.66,
-        "share_of_perfect": 0.827,
-        "days_traded": 45,
+        "eur_per_day": 184.18,
+        "share_of_perfect": 0.823,
+        "days_traded": 46,
         "days_skipped": 0,
-        "losing_days": 0
+        "losing_days": 1
       }
     },
     "daily": [
@@ -945,6 +945,21 @@
         "discharge_d1": 8,
         "shape_mae_model": 14.336458333333333,
         "shape_mae_d1": 21.338003472222223
+      },
+      {
+        "delivery_day": "2026-12-23",
+        "hours": 24,
+        "value_perfect": 24.538599999999974,
+        "value_model": -17.350199999999973,
+        "traded_model": true,
+        "charge_model": 3,
+        "discharge_model": 17,
+        "value_d1": -17.350199999999973,
+        "traded_d1": true,
+        "charge_d1": 3,
+        "discharge_d1": 17,
+        "shape_mae_model": 27.998333333333335,
+        "shape_mae_d1": 35.68267361111111
       }
     ]
   },
