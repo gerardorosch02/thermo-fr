@@ -1,5 +1,5 @@
 {
-  "written_at_utc": "2026-12-25T19:19:19Z",
+  "written_at_utc": "2026-12-26T18:06:00Z",
   "feature_set": "honest_v2",
   "published_feature_sets": [
     "honest_v2",
@@ -9,10 +9,10 @@
   "fallback_model_file": "model/honest.txt",
   "model_note": "Every forecast version in forecasts.csv and scores.csv carries the model that produced it in the model column: gbm:<file> for a stored model, with the suffix :fallback when the default model's inputs were missing and the fallback model was used, and gbm for a model fitted live.",
   "window_days": 90,
-  "from_day": "2026-09-26",
-  "tomorrow": "2026-12-26",
+  "from_day": "2026-09-27",
+  "tomorrow": "2026-12-27",
   "forecast_versions": 101,
-  "actual_days": 81,
+  "actual_days": 82,
   "scored_versions": 101,
   "live_record": {
     "default": {
@@ -196,8 +196,8 @@
     "command": "settle",
     "kind": "scheduled",
     "delivery_day": null,
-    "started_at_utc": "2026-12-25T19:18:45Z",
-    "finished_at_utc": "2026-12-25T19:19:18Z",
+    "started_at_utc": "2026-12-26T18:04:44Z",
+    "finished_at_utc": "2026-12-26T18:05:59Z",
     "status": "ok",
     "message": ""
   },
