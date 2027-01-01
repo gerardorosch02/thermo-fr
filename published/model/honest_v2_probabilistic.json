@@ -7,10 +7,10 @@
     "negative": "honest_v2_negative.txt",
     "spike": "honest_v2_spike.txt"
   },
-  "fitted_at_utc": "2026-12-01T07:29:37Z",
+  "fitted_at_utc": "2027-01-01T07:30:10Z",
   "train_from": "2021-01-01",
-  "train_to": "2026-12-01",
-  "train_hours": 51816,
+  "train_to": "2027-01-01",
+  "train_hours": 52560,
   "features": [
     "hour",
     "dow",
@@ -106,7 +106,7 @@
     0.9
   ],
   "alpha": 0.2,
-  "conformal_margin": 5.822,
+  "conformal_margin": 2.848,
   "conformal_window_days": 90,
   "spike_percentile": 0.95,
   "trailing_days": 365,
@@ -115,25 +115,25 @@
     "num_leaves": 31
   },
   "recent_check": {
-    "from": "2026-11-02",
-    "to": "2026-12-01",
-    "hours": 673,
-    "raw_coverage_10_90": 0.7207,
-    "coverage_10_90_with_margin": 0.8024,
-    "pinball_mean": 10.498,
+    "from": "2026-12-03",
+    "to": "2027-01-01",
+    "hours": 697,
+    "raw_coverage_10_90": 0.759,
+    "coverage_10_90_with_margin": 0.802,
+    "pinball_mean": 9.172,
     "excluded_from_stored_fit": false,
     "note": "a check on the last days by models fitted without them; the stored files were then fitted on all rows including these days"
   },
   "events": {
     "negative": {
       "events": 1651,
-      "hours": 51816,
-      "base_rate": 0.0319
+      "hours": 52560,
+      "base_rate": 0.0314
     },
     "spike": {
-      "events": 6943,
-      "hours": 51097,
-      "base_rate": 0.1359
+      "events": 7062,
+      "hours": 51841,
+      "base_rate": 0.1362
     }
   },
   "frozen_holdout": {
